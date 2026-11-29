@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STMLH DIGITAL WORLD | Future Tech, AI & Digital Solutions</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #0b1120;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+        header {
+            background: rgba(15, 23, 42, 0.95);
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #1e293b;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            flex-wrap: wrap;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #38bdf8;
+            letter-spacing: 1px;
+        }
+        .logo span {
+            color: #ffffff;
+        }
+        nav {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 8px;
+        }
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #38bdf8;
+        }
+        .hero {
+            text-align: center;
+            padding: 90px 8% 70px;
+            background: radial-gradient(circle at top, #1e293b 0%, #0b1120 75%);
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.15);
+            color: #38bdf8;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 18px;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            color: #ffffff;
+            margin-bottom: 18px;
+            line-height: 1.2;
+        }
+        .hero p {
+            max-width: 720px;
+            margin: 0 auto 30px;
+            font-size: 1.1rem;
+            color: #94a3b8;
+        }
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .btn-primary {
+            background: #0284c7;
+            color: #ffffff;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .btn-primary:hover {
+            background: #0369a1;
+        }
+        .btn-secondary {
+            border: 1px solid #38bdf8;
+            color: #38bdf8;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .btn-secondary:hover {
+            background: rgba(56, 189, 248, 0.1);
+        }
+        section {
+            padding: 65px 8%;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: #ffffff;
+            margin-bottom: 12px;
+        }
+        .section-subtitle {
+            text-align: center;
+            color: #94a3b8;
+            max-width: 650px;
+            margin: 0 auto 45px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 24px;
+        }
+        .card {
+            background: #111827;
+            border: 1px solid #1f2937;
+            padding: 28px;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+        .card:hover {
+            border-color: #38bdf8;
+            transform: translateY(-4px);
+        }
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+            font-size: 1.25rem;
+        }
+        .card p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+        }
+        .about-box {
+            background: #111827;
+            border: 1px solid #1f2937;
+            border-radius: 14px;
+            padding: 35px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .about-box h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+            font-size: 1.4rem;
+        }
+        .contact-box {
+            background: #0f172a;
+            border: 1px solid #1e293b;
+            border-radius: 14px;
+            padding: 35px;
+            max-width: 850px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .contact-info {
+            margin-top: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+            text-align: left;
+        }
+        .info-item {
+            background: #1e293b;
+            padding: 16px;
+            border-radius: 8px;
+        }
+        .info-item strong {
+            color: #38bdf8;
+            display: block;
+            margin-bottom: 5px;
+        }
+        footer {
+            background: #070b14;
+            text-align: center;
+            padding: 25px 8%;
+            border-top: 1px solid #1e293b;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+        footer a {
+            color: #38bdf8;
+            text-decoration: none;
+            margin: 0 8px;
+        }
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2rem; }
+            header { flex-direction: column; align-items: flex-start; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">STMLH <span>DIGITAL WORLD</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#services">Our Services</a>
+            <a href="#ai">AI Solutions</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <div class="badge">AI • Software • Web • Digital Innovation</div>
+        <h1>Welcome to STMLH DIGITAL WORLD</h1>
+        <p>भविष्य की आर्टिफिशियल इंटेलिजेंस (AI), वेबसाइट डेवलपमेंट, सॉफ्टवेयर समाधान, क्लाउड टेक्नोलॉजी और विश्वसनीय डिजिटल सेवाओं का एक आधुनिक केंद्र।</p>
+        <div class="btn-group">
+            <a href="#services" class="btn-primary">हमारी सेवाएं देखें</a>
+            <a href="#contact" class="btn-secondary">संपर्क करें</a>
+        </div>
+    </div>
+
+    <section id="about">
+        <h2 class="section-title">About Us (हमारे बारे में)</h2>
+        <p class="section-subtitle">सुधीर तिवारी (Sudhir Tiwari) के नेतृत्व में तकनीक, शिक्षा और डिजिटल सशक्तिकरण की एक नई पहल।</p>
+        <div class="about-box">
+            <h3>STMLH का विज़न और अर्थ</h3>
+            <p><strong>STMLH DIGITAL WORLD</strong> की स्थापना इस उद्देश्य से की गई है कि आधुनिक तकनीक, आर्टिफिशियल इंटेलिजेंस (AI), और डिजिटल सेवाएं हर व्यक्ति और व्यवसाय तक सरल और विश्वसनीय रूप में पहुँच सकें।</p>
+            <br>
+            <p><strong>S</strong> (Sudhir / Smart) • <strong>T</strong> (Tiwari / Technology) • <strong>M</strong> (Modern) • <strong>L</strong> (Learning) • <strong>H</strong> (Hub) — हम डिजिटल सेवाओं, ऑनलाइन शिक्षा और भविष्य की तकनीकों को एक मंच पर जोड़ने के लिए प्रतिबद्ध हैं।</p>
+        </div>
+    </section>
+
+    <section id="services">
+        <h2 class="section-title">Our Services & Solutions</h2>
+        <p class="section-subtitle">आधुनिक तकनीक और व्यावहारिक डिजिटल आवश्यकताओं के लिए संपूर्ण समाधान</p>
+        <div class="grid">
+            <div class="card" id="ai">
+                <h3>Artificial Intelligence (AI)</h3>
+                <p>व्यवसाय और दैनिक कार्यों को तेज़ व स्मार्ट बनाने के लिए आधुनिक AI टूल्स, ऑटोमेशन और डिजिटल वर्कफ़्लो समाधान।</p>
+            </div>
+            <div class="card">
+                <h3>Website Development</h3>
+                <p>मोबाइल और कंप्यूटर दोनों पर तेज़ व आकर्षक दिखने वाली आधुनिक, सुरक्षित और रिस्पॉन्सिव वेबसाइट का निर्माण।</p>
+            </div>
+            <div class="card">
+                <h3>Software & Mobile Apps</h3>
+                <p>विभिन्न व्यावसायिक आवश्यकताओं के अनुरूप कस्टम सॉफ्टवेयर और एंड्रॉइड मोबाइल एप्लिकेशन विकास की योजना।</p>
+            </div>
+            <div class="card">
+                <h3>Digital & CSC Services</h3>
+                <p>नागरिकों के लिए विश्वसनीय ऑनलाइन सेवाएं, डिजिटल सहायता, और आवश्यक प्रमाण-पत्र व फॉर्म संबंधित मार्गदर्शन।</p>
+            </div>
+            <div class="card">
+                <h3>Cloud & Automation</h3>
+                <p>डेटा प्रबंधन, क्लाउड आधारित कार्यप्रणाली और स्वचालित (Automated) डिजिटल सिस्टम का विकास।</p>
+            </div>
+            <div class="card">
+                <h3>Digital Education</h3>
+                <p>तकनीकी जागरूकता, ऑनलाइन लर्निंग और कौशल विकास के माध्यम से समाज को डिजिटल रूप से सक्षम बनाना।</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Contact Us (संपर्क करें)</h2>
+        <p class="section-subtitle">किसी भी डिजिटल सेवा, वेबसाइट या तकनीकी जानकारी के लिए हमसे जुड़ें</p>
+        <div class="contact-box">
+            <h3>संचालक: सुधीर तिवारी (Sudhir Tiwari)</h3>
+            <div class="contact-info">
+                <div class="info-item">
+                    <strong>पता (Address):</strong>
+                    ग्राम रंका, पोस्ट रंका बौलिया, जिला गढ़वा, झारखंड - 822114
+                </div>
+                <div class="info-item">
+                    <strong>मोबाइल / WhatsApp:</strong>
+                    +91 9431775684
+                </div>
+                <div class="info-item">
+                    <strong>ईमेल (Email):</strong>
+                    sudhirkumart47@gmail.com
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 STMLH DIGITAL WORLD. All Rights Reserved. | Developed by Sudhir Tiwari</p>
+        <p style="margin-top: 8px;">
+            <a href="privacy-policy.html">Privacy Policy</a> | 
+            <a href="terms.html">Terms & Conditions</a>
+        </p>
+    </footer>
+
+</body>
+</html>
