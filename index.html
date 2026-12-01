@@ -1,1 +1,275 @@
-index.html
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STMLH</title>
+  <meta name="description" content="STMLH - डिजिटल सेवाएँ, शिक्षा और तकनीकी जानकारी, हार्मोनियम एवं संगीत सामग्री तथा उपयोगी वेब संसाधन।" />
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --surface: #ffffff;
+      --primary: #16325c;
+      --accent: #1e6091;
+      --text: #1f2937;
+      --muted: #5b6575;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #ffffff;
+      padding: 20px 16px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    .nav-wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      color: #ffffff;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.95rem;
+    }
+
+    nav a {
+      color: #eef4ff;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .hero {
+      max-width: 1080px;
+      margin: 28px auto 12px;
+      padding: 36px 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .hero h1 {
+      font-size: 1.9rem;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 780px;
+      font-size: 1.02rem;
+    }
+
+    main {
+      max-width: 1080px;
+      margin: 0 auto 36px;
+      padding: 0 16px;
+    }
+
+    section {
+      margin-top: 24px;
+    }
+
+    .section-title {
+      font-size: 1.3rem;
+      color: var(--primary);
+      margin-bottom: 14px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .card h3 {
+      font-size: 1.08rem;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .status-box {
+      background: var(--surface);
+      border: 1px dashed #94a3b8;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    .status-box strong {
+      display: block;
+      color: var(--primary);
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+    }
+
+    footer {
+      background: var(--primary);
+      color: #e2e8f0;
+      padding: 22px 16px;
+      margin-top: 40px;
+      font-size: 0.92rem;
+    }
+
+    .footer-wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+    }
+
+    .footer-links a {
+      color: #ffffff;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">STMLH</a>
+      <nav aria-label="मुख्य नेविगेशन">
+        <a href="#about">परिचय</a>
+        <a href="#services">डिजिटल सेवाएँ</a>
+        <a href="#music-tech">संगीत व तकनीक</a>
+        <a href="#contact">संपर्क</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="about">
+      <h1>STMLH</h1>
+      <p>
+        डिजिटल जानकारी, शिक्षा, तकनीक, संगीत एवं हार्मोनियम सीखने से जुड़ी उपयोगी सामग्री तथा आवश्यक वेब संसाधनों के लिए एक व्यवस्थित मंच।
+      </p>
+    </section>
+
+    <section id="services">
+      <h2 class="section-title">डिजिटल सेवाएँ</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>डिजिटल जानकारी एवं मार्गदर्शन</h3>
+          <p>ऑनलाइन सेवाओं, आवेदन प्रक्रियाओं और डिजिटल टूल्स से जुड़ी स्पष्ट एवं उपयोगी सामान्य जानकारी।</p>
+        </div>
+        <div class="card">
+          <h3>दस्तावेज़ व पोर्टल सहायता</h3>
+          <p>सामान्य नागरिक व डिजिटल सेवाओं से संबंधित आधिकारिक पोर्टल्स की सही जानकारी और मार्गदर्शन।</p>
+        </div>
+        <div class="card">
+          <h3>संसाधन एवं अपडेट</h3>
+          <p>नियमित रूप से अद्यतन होने वाली उपयोगी सूचनाएँ और दिशा-निर्देश।</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="music-tech">
+      <h2 class="section-title">शिक्षा, तकनीकी जानकारी और हार्मोनियम एवं संगीत</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>हार्मोनियम एवं संगीत (STMLH)</h3>
+          <p>सरगम, अलंकार, रियाज़ और भारतीय शास्त्रीय व सुगम संगीत की समझ से जुड़े शैक्षणिक नोट्स व मार्गदर्शन।</p>
+        </div>
+        <div class="card">
+          <h3>शिक्षा व अध्ययन सामग्री</h3>
+          <p>सीखने और अभ्यास को सरल बनाने के लिए व्यवस्थित विषय-सामग्री और अभ्यास सुझाव।</p>
+        </div>
+        <div class="card">
+          <h3>तकनीकी जानकारी</h3>
+          <p>कंप्यूटर, इंटरनेट, वेबसाइट और आधुनिक डिजिटल टूल्स के व्यावहारिक उपयोग की सरल जानकारी।</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">संपर्क</h2>
+      <div class="status-box">
+        <strong>Coming Soon</strong>
+        <span>Contact Details Will Be Updated Later</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-wrap">
+      <div>STMLH</div>
+      <div class="footer-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
